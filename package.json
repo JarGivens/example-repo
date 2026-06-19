@@ -16,7 +16,7 @@
   },
   "homepage": "https://github.com/JarGivens/example-repo#readme",
   "devDependencies": {
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.61.0",
     "@types/node": "^25.6.0"
   }
 }
